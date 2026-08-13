@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    padding: 20px 8%;
+    background: #111827;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #38bdf8;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    min-height: 90vh;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+section div:first-child {
+    max-width: 650px;
+}
+
+section h3 {
+    color: #38bdf8;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+section h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+section h2 {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 12px 22px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+
+section img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+}
+.about,
+.skills {
+    min-height: auto;
+    padding: 80px 8%;
+    justify-content: center;
+}
+
+.about div,
+.skills div {
+    width: 100%;
+    max-width: 900px;
+}
+
+.about h2,
+.skills h2 {
+    color: #38bdf8;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    margin-bottom: 15px;
+}
+
+.skill {
+    margin: 25px 0;
+}
+
+.skill span {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.bar {
+    width: 100%;
+    height: 10px;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar div {
+    height: 100%;
+    background: #38bdf8;
+    border-radius: 10px;
+}
